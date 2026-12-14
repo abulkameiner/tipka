@@ -48,6 +48,17 @@ body {
   color: var(--muted);
 }
 
+.student-info {
+  margin: 0.25rem 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+#status-filter-label {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
 .task-form {
   display: grid;
   gap: 0.75rem;
@@ -262,4 +273,22 @@ button:focus-visible {
   color: #ffffff;
   background: var(--done);
   border-color: var(--done);
+}
+
+/* На широком экране форма остаётся рядом со списком задач. */
+@media (min-width: 1050px) {
+  .page-header { padding: 1rem 2rem; }
+  .page-main {
+    max-width: 86rem;
+    grid-template-columns: minmax(17rem, 1fr) minmax(28rem, 2fr);
+    gap: 1rem;
+    padding: 0 2rem;
+    align-items: start;
+  }
+  .panel:has(#stats-heading) { grid-column: 1 / -1; }
+  .panel:has(#form-title) { grid-column: 1; grid-row: 2 / span 2; }
+  .panel:has(#filters-heading), .panel:has(#list-heading) { grid-column: 2; }
+  .panel:has(#filters-heading) .task-form { grid-template-columns: 1fr 1fr; }
+  .panel:has(#filters-heading) .form-actions { align-items: end; }
+  .task-card { gap: .35rem .7rem; }
 }

@@ -82,6 +82,7 @@ export default function App() {
     <>
       <header className="page-header">
         <h1>Задачи на React и API</h1>
+        <p>Рахманов А.А. — ЭФБО-16-25</p>
         <p className="storage-message">
           Вариант {variantNumber}. Данные загружаются с учебного сервера по адресу из VITE_API_URL.
         </p>

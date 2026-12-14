@@ -6,7 +6,7 @@ import { pathToFileURL } from "node:url";
 
 import { DELAY_MAX_MS, PRIORITIES, Q_MAX_LENGTH, categories, tasks } from "./data.js";
 
-const DEFAULT_PORT = 5505;
+const DEFAULT_PORT = 5508;
 const HOST = "127.0.0.1";
 const BASE_PATH = "/api";
 

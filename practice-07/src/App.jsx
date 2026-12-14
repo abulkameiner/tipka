@@ -63,6 +63,7 @@ export default function App() {
     <>
       <header className="page-header">
         <h1>Задачи на React</h1>
+        <p className="student-info">Рахманов А.А., ЭФБО-16-25</p>
         <p className="storage-message">
           Вариант {variantNumber}. Данные хранятся в памяти страницы: перезагрузка возвращает исходный набор.
         </p>

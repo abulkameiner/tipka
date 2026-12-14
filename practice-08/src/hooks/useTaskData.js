@@ -14,6 +14,15 @@ export function useTaskData({ api, filters }) {
   const [pending, setPending] = useState(false);
   const [revision, setRevision] = useState(0);
 
+  const tasks = snapshot.tasks;
+  const isLoading = status === "loading";
+
+  // Демонстрация переходов состояния для задания 2 КР3.
+  // В StrictMode повторные строки в консоли ожидаемы.
+  useEffect(() => {
+    console.log(isLoading, tasks.length);
+  }, [isLoading, tasks]);
+
   const mountedRef = useRef(true);
   const mutationRef = useRef(null);
 
@@ -142,6 +151,8 @@ export function useTaskData({ api, filters }) {
   );
 
   return {
+    tasks,
+    isLoading,
     snapshot,
     status,
     error,
