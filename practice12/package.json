@@ -1,0 +1,19 @@
+{
+  "name": "practice-12",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env src/server.js",
+    "dev": "node --watch --env-file=.env src/server.js",
+    "check:queries": "node --test checks/query-builders.test.js",
+    "check:db": "node --env-file=.env.test --test checks/db.live.test.js",
+    "test": "node --test checks/query-builders.test.js checks/store.test.js checks/db-errors.test.js checks/http.test.js",
+    "test:db": "node --env-file=.env.test --test checks/db.live.test.js",
+    "demo:query": "node --env-file=.env.test examples/kr4-query.mjs"
+  },
+  "dependencies": {
+    "express": "5.1.0",
+    "pg": "^8.16.3"
+  }
+}
